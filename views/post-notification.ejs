@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="../public/styles/post.css">
+
+</head>
+<body>
+    <header class="p-3 mb-3 border-bottom"> 
+        <div class="container"> 
+            <div class="d-flex flex-wrap align-items-center justify-content-center justify-content-lg-start"> 
+                <a href="/" class="d-flex align-items-center mb-2 mb-lg-0 link-body-emphasis text-decoration-none"> 
+                    <svg class="bi me-2" width="40" height="32" role="img" aria-label="Bootstrap"><use xlink:href="#bootstrap"></use></svg> 
+                </a> 
+                <ul class="nav col-12 col-lg-auto me-lg-auto mb-2 justify-content-center mb-md-0"> 
+                    <li style="font-size: 30px; justify-content: center;">PinPoint</li> 
+                    <div><img class="pin-logo" src="../public/images/pin-angle.svg"></div>
+                </ul> 
+                <form class="col-12 col-lg-auto mb-3 mb-lg-0 me-lg-3" role="search"> </form> 
+                <div class="dropdown text-end"> 
+                    <a href="#" class="d-block link-body-emphasis text-decoration-none dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="true"> 
+                        <img src="https://github.com/mdo.png" alt="mdo" width="32" height="32" class="rounded-circle"> 
+                    </a>  
+                </div> 
+            </div> 
+        </div>
+
+    <form action="/post-notification" method="POST">
+        <div class="full-content">
+            <div class="title">Title </div>
+            <div class="notification-form" >
+                <textarea name="title" class="title-input" type="text"  rows="2" cols="100" placeholder="Enter title here..." required ></textarea>
+            </div>
+
+            <div class="content">Content</div>
+            <div class="notification-form">
+                <textarea name="content" rows="5" cols="100" placeholder="Enter title here..." required></textarea>
+            </div>
+
+            <label for="notificationType">Notification Type:</label>
+            <select name="category" id="notificationType" required>
+                <option value="All">All</option>
+                <option value="Event">Event</option>
+                <option value="Exam">Exam</option>
+                <option value="General">General</option>
+                <option value="Holiday">Holiday</option>
+                <option value="Urgent">Urgent</option>
+            </select>
+
+            <div class="button-container">
+                <button class="post-button" type="submit">Post Notification</button>
+            </div>
+        </div> 
+    </form>   
+        
+    <footer class="d-flex flex-wrap justify-content-between align-items-center py-3 my-40 border-top"> 
+        <p class="col-md-4 mb-0 text-body-primary">© 2026 PinPoint</p> 
+        <a href="/" class="col-md-4 d-flex align-items-center justify-content-center mb-3 mb-md-0 me-md-auto link-body-emphasis text-decoration-none" aria-label="Bootstrap"> 
+            <svg class="bi me-2" width="40" height="32" aria-hidden="true"><use xlink:href="#bootstrap"></use></svg> 
+        </a> 
+        <ul class="nav col-md-4 justify-content-around"> 
+            <li>PUNE ENGG COLLEGE</li> 
+        </ul> 
+    </footer>
+</body>
+</html>
